@@ -98,6 +98,7 @@ Execution boundaries for untrusted code, environment lifecycle and process isola
 Model-provider access, API compatibility, rate limiting and inference-aware traffic distribution.
 
 - [Agent Router (formerly Envoy AI Gateway)](https://github.com/theagentrouter/agent-router) - Envoy-based gateway for unified model and tool access.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway written in Go (Kratos) with a React console, offering OpenAI and Anthropic compatibility, multi-upstream key pools with automatic failover, rate limits, and prepaid usage billing.
 - [Gateway API Inference Extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) - Kubernetes Gateway API extensions and integration for inference traffic.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Model-provider abstraction and proxy gateway for LLM requests.
 - [llm-d](https://github.com/llm-d/llm-d) - Kubernetes-native distributed LLM inference stack.
