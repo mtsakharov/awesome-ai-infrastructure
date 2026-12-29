@@ -169,6 +169,7 @@ Traces, experiments, quality tests and performance measurements.
 
 - [DeepEval](https://github.com/confident-ai/deepeval) - Python framework for constructing and running LLM evaluations.
 - [Langfuse](https://github.com/langfuse/langfuse) - LLM application tracing, evaluation and prompt management.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare observations from repeated n8n missions and follow the recorded steps to their receipts.
 - [OpenInference](https://github.com/Arize-ai/openinference) - Semantic conventions and instrumentation for AI traces.
 - [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-specification) - Vendor-neutral telemetry specifications for instrumentation.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - AI observability and evaluation tooling.
